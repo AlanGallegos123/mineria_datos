@@ -1,0 +1,11 @@
+# Archivos temporales de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# HTML sin comprimir (pesa ~98 MB; en el repositorio va comprimido como data/reseñas.html.gz)
+data/reseñas.html
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

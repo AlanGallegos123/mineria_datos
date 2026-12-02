@@ -1,0 +1,50 @@
+{
+  "notebook": "03_regresion_logistica",
+  "resultados": [
+    {
+      "modelo": "Línea base (siempre 'Negativa')",
+      "accuracy": 0.6003354528613628,
+      "precision_macro": 0.20011181762045427,
+      "recall_macro": 0.3333333333333333,
+      "f1_macro": 0.2500873392046136
+    },
+    {
+      "modelo": "A · Logística con 10 variables",
+      "accuracy": 0.6069193411104992,
+      "precision_macro": 0.5120570066582598,
+      "recall_macro": 0.5223060759559427,
+      "f1_macro": 0.515451176550255
+    },
+    {
+      "modelo": "B · Logística con palabras (TF-IDF)",
+      "accuracy": 0.7603765082861863,
+      "precision_macro": 0.6811613399977512,
+      "recall_macro": 0.6961829807388127,
+      "f1_macro": 0.6870536207520472
+    }
+  ],
+  "matriz_confusion_B": {
+    "clases": [
+      "Negativa",
+      "Neutral",
+      "Positiva"
+    ],
+    "valores": [
+      [
+        20539,
+        2848,
+        594
+      ],
+      [
+        1325,
+        4339,
+        2319
+      ],
+      [
+        337,
+        2149,
+        5496
+      ]
+    ]
+  }
+}

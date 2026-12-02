@@ -1,0 +1,52 @@
+{
+  "notebook": "04_arbol_decision_clasificacion",
+  "resultados": [
+    {
+      "modelo": "Árbol de decisión (10 variables + 300 palabras)",
+      "accuracy": 0.666399639513343,
+      "precision_macro": 0.5803876261280948,
+      "recall_macro": 0.6023576794676934,
+      "f1_macro": 0.5878617051078732
+    }
+  ],
+  "mejores_hiperparametros": {
+    "max_depth": 16,
+    "min_samples_leaf": 100
+  },
+  "importancias_top10": {
+    "palabra_no": 0.2643,
+    "palabras_positivas": 0.2107,
+    "palabras_negativas": 0.1555,
+    "palabra_pero": 0.0643,
+    "palabra_bien": 0.0352,
+    "palabra_buen": 0.0261,
+    "palabra_muy": 0.0201,
+    "prop_mayusculas": 0.014,
+    "palabra_perfecto": 0.0139,
+    "palabra_problema": 0.0136
+  },
+  "matriz_confusion": {
+    "clases": [
+      "Negativa",
+      "Neutral",
+      "Positiva"
+    ],
+    "valores": [
+      [
+        18280,
+        4030,
+        1671
+      ],
+      [
+        1958,
+        3059,
+        2966
+      ],
+      [
+        1067,
+        1634,
+        5281
+      ]
+    ]
+  }
+}

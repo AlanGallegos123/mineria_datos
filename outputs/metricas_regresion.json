@@ -1,0 +1,50 @@
+{
+  "notebook": "05_regresion_estrellas",
+  "resultados": [
+    {
+      "modelo": "Línea base (siempre el promedio)",
+      "RMSE": 1.165927083982545,
+      "R2": 0.0
+    },
+    {
+      "modelo": "Regresión lineal OLS (10 variables)",
+      "RMSE": 0.9819583716569812,
+      "R2": 0.2907
+    },
+    {
+      "modelo": "Árbol de regresión (10 variables + 300 palabras)",
+      "RMSE": 0.8139286731690742,
+      "R2": 0.5127
+    }
+  ],
+  "coeficientes_ols": {
+    "const": 2.167,
+    "n_palabras": -0.005,
+    "n_exclamaciones": 0.0327,
+    "n_interrogaciones": -0.1382,
+    "prop_mayusculas": -0.0329,
+    "palabras_positivas": 0.3454,
+    "palabras_negativas": -0.3776,
+    "tema_defecto": -0.1965,
+    "tema_devolucion": -0.2478,
+    "tema_envio": -0.1165,
+    "tema_talla": -0.0179
+  },
+  "escenario_mejora": {
+    "Situación actual": {
+      "Promedio de estrellas": 2.2,
+      "% de reseñas negativas (1-2★)": 60.03,
+      "% de reseñas de 4★": 19.98
+    },
+    "Escenario (+1 nivel)": {
+      "Promedio de estrellas": 2.42,
+      "% de reseñas negativas (1-2★)": 56.34,
+      "% de reseñas de 4★": 22.83
+    },
+    "Cambio": {
+      "Promedio de estrellas": 0.22,
+      "% de reseñas negativas (1-2★)": -3.69,
+      "% de reseñas de 4★": 2.85
+    }
+  }
+}
