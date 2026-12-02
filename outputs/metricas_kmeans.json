@@ -1,0 +1,14 @@
+{
+  "notebook": "06_kmeans_segmentacion_resenas",
+  "k": 6,
+  "wcss": 559211.5171032974,
+  "silhouette": 0.28103103956778785,
+  "clusters": {
+    "Insatisfechos breves": 83688,
+    "Satisfechos y elogiosos": 70194,
+    "Quejas detalladas": 32195,
+    "Emotivos (muchas exclamaciones)": 9148,
+    "Preguntones (dudas y reclamos)": 2512,
+    "Gritones (todo en MAYÚSCULAS)": 1989
+  }
+}
